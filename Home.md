@@ -15,7 +15,7 @@ The formal tool-generated API documentation for the libraries can be found [here
 * [[Deck|DeckInterface]] standardizes the functionality of deck-like objects.
 * [[Hand|HandInterface]] standardizes the functionality of hand-like objects.
 * [[CardHash|CardHashInterface]] is any of several hash functions on sets of cards for use in various games.
-* [[HandValue|HandValueInterface]] is a collection of info about the relative value of a hand in a game.
+* [[HandValue|HandValueBase]] is a collection of info about the relative value of a hand in a game.
 
 ## Dart
 
