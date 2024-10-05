@@ -16,5 +16,10 @@ Value       | Suit (French, Latin [ES, IT, PT], German, Swiss, Tarot)
 3           | Hearts / Cups / Hearts / Roses / Cups
 4           | Spades / Swords / Leaves / Shields / Swords
 
+## Source files
+
+[Dart](https://github.com/lcrocker/ojpoker/blob/main/dart/lib/cards/suit.dart)
+&nbsp;&middot;&nbsp;
+[Rust](https://github.com/lcrocker/ojpoker/blob/main/rust/src/cards/suit.rs)
 
 ## Questions, comments?
