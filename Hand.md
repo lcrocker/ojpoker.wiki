@@ -1,13 +1,23 @@
 # Hand
 
-There is one interface (`HandInterface` in Dart and `HandTrait` in Rust)
-with two implementing classes: `Hand` and `OrphanHand` (both languages).
+This is the more complete of the two classes implementing [[HandInterface]].
+Every `Hand` is associated with a `Deck`, and is created from it, e.g.:
+```
+var d = Deck("poker");
+var h = d.newHand();
+```
+These have many convenience functions useful for implementing player hands
+in card games, for example, `h.draw(2)` will cause the hand to be dealt two
+cards from its associated deck. The `Hand` also uses its associated deck
+for error checking: for example, a hand from a Spanish deck would allow
+knights/cavaliers, where a hand from a Pinochle deck would not; but the
+latter would allow two nines of diamonds, while a hand from a poker deck
+would not.
 
-An [OrphanHand] is simply a list of cards, with some useful methods for
-manipulating them.
-A [Hand] is such a list with an associated [Deck]. These should be used in
-preference to `OrphanHand` when possible, since the offer more error checking
-and many convenience functions.
+## Source code
 
-Either hand type can be used to implement player hands, discard piles,
-Texas Hold'em boards, active tricks, solitaire tableaux, etc.
+[Dart](https://github.com/lcrocker/ojpoker/blob/main/dart/lib/cards/hand.dart)
+&nbsp;&middot;&nbsp;
+[Rust](https://github.com/lcrocker/ojpoker/blob/main/rust/src/cards/hand.rs)
+
+## Questions, comments?
