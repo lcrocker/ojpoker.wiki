@@ -28,5 +28,10 @@ The library makes this nearly automatic for most games.
 
 [[Joker]]s do not have a rank. See [[Card]] for their representation.
 
-## Questions, commentary?
+## Source files
 
+[Dart](https://github.com/lcrocker/ojpoker/blob/main/dart/lib/cards/rank.dart)
+&nbsp;&middot;&nbsp;
+[Rust](https://github.com/lcrocker/ojpoker/blob/main/rust/src/cards/rank.rs)
+
+## Questions, commentary?
