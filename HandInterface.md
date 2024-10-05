@@ -11,3 +11,11 @@ and many convenience functions.
 
 Either hand type can be used to implement player hands, discard piles,
 Texas Hold'em boards, active tricks, solitaire tableaux, etc.
+
+## Source code
+
+[Dart](https://github.com/lcrocker/ojpoker/blob/main/dart/lib/cards/hand.dart)
+&nbsp;&middot;&nbsp;
+[Rust](https://github.com/lcrocker/ojpoker/blob/main/rust/src/cards/hand.rs)
+
+## Questions, comments?
