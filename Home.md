@@ -1,22 +1,24 @@
 # This is the **ojpoker** wiki.
-It is intended for questions and discussion about the OneJoker Project codebase.
-API documentation can be found [here](https://lcrocker.github.io/ojpoker/index.html).
+It is intended to provide better documentation and a place for questions and discussion about the OneJoker Project codebase.
+The formal tool-generated API documentation can be found [here](https://lcrocker.github.io/ojpoker/index.html).
 
 ## Common types / classes
 
 * [[Rank]]
 * [[Suit]]
-* [[Card]]
 * [[Ordinal]]
+* [[Card]]
 * [[MasterDeck]] 
-* [[CardStack]]
 * [[Deck]]
 * [[Hand]]
+* [[OrphanHand]]
+* [[CardHash]]
+* [[HandValue]]
 
 ## Dart
 
-* [[Libraries|Dart_Libraries]]
+* [[Dart Library]]
 
 ## Rust
 
-* [[Libraries|Rust_Libraries]]
+* [[Rust Library]]
