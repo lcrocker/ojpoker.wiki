@@ -7,16 +7,16 @@ The formal tool-generated API documentation for the libraries can be found [here
 
 ## Common types / classes
 
-* [[Rank]]
-* [[Suit]]
-* [[Ordinal]]
-* [[Card]]
-* [[MasterDeck]] 
-* [[Deck]]
-* [[Hand]]
-* [[OrphanHand]]
-* [[CardHash]]
-* [[HandValue]]
+* [[Rank]] is the value of a playing card independent of suit, e.g. four, queen.
+* [[Suit]] is the pip symbol independent of rank, e.g. club, heart.
+* [[Ordinal]] is a small integer type identifying the whole card, e.g. 42 = ten of diamonds.
+* [[Card]] is the playing card represented by an ordinal, e.g. joker, nine of spades.
+* [[MasterDeck]] is the complete set of cards used for a particular game, e.g. English, Pinochle.
+* [[Deck]] is the "live" deck from which cards are drawn for a game.
+* [[Hand]] is a set of cards drawn from a particular deck, such as a player hand or discard pile.
+* [[OrphanHand]] is a general-use set of cards not from a particular deck.
+* [[CardHash]] is any of several hash functions on sets of cards for use in various games.
+* [[HandValue]] is a collection of info about the relative value of a hand in a game.
 
 ## Dart
 
