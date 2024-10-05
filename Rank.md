@@ -27,3 +27,6 @@ aces there to make comparisons faster.
 The library makes this nearly automatic for most games.
 
 [[Joker]]s do not have a rank. See [[Card]] for their representation.
+
+## Questions, commentary?
+
