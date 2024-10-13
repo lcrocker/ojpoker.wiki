@@ -18,7 +18,7 @@ The name of the function describes some basic attributes of the hash:
 
 ### Implementations
 
-[[FNVhash]]
+[[FNVHash]]
 &nbsp;&middot;&nbsp;
 [[PositionalHash]]
 &nbsp;&middot;&nbsp;
