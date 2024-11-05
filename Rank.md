@@ -15,8 +15,8 @@ Value       | Rank
 9           | Nine
 10          | Ten
 11          | Jack / Under
-12          | Knight / Cavalier / Ober
-13          | Queen
+12          | Knight / Cavalier
+13          | Queen / Ober
 14          | King
 15          | Ace (high)
 
