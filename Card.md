@@ -1,5 +1,3 @@
-# Card
-
 The [[Card]] is a one-member anonymous tuple, represented by a single small integer
 in the range 0..63.
 See [[Integer representation of playing cards]] for details.
