@@ -1,5 +1,3 @@
-# Rank
-
 The rank class is a simple enumeration class representing the rank of a playing card. I require (and enforce) specific numeric values for the ranks so that we can share data easily between languages. To accommodate most European and American types of playing cards, I assign the following numeric values:
 
 Value       | Rank
