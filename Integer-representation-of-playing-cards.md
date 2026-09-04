@@ -1,4 +1,4 @@
-Rather than using a structured object with rank and suit as fields, cards in the OneJoker library
+Rather than using a structured object with rank and suit as fields, [[Card]]s in the OneJoker library
 are reprented by a single integer in the range 0..63.
 However, this integer is set up so that the low two bits represent the suit and the upper six bits
 represent the rank, so it's kind of structured object anyway, we just use bitwise operations to get
