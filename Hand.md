@@ -14,7 +14,7 @@ var h = Hand::new(&d);
 When you create a `Hand`, you must pass a pointer to the associated `Deck`.
 `Deck` is a sharable object, so you can create more than one hand from the
 same deck, then each hand can call functions like `h.draw(2)` to draw cards
-from the same deck.
+from the same deck, and all works as expected.
 
 ## Source code
 
