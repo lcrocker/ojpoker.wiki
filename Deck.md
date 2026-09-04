@@ -8,6 +8,6 @@ and must be created with a specific [[DeckType]].
 
 ## Source code
 
-[Rust](https://github.com/lcrocker/onejoker/blob/main/onejoker/src/containers/deck.rs)
+(https://github.com/lcrocker/onejoker/blob/main/onejoker/src/containers/deck.rs)
 
 ## Questions, comments?
