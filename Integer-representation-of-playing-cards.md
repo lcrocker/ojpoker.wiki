@@ -30,7 +30,7 @@ Value     | Card
 . . .     | . . .
 46        | Jack of Hearts
 47        | Jack of spades
-48        | Knight / Cavalier of spades
+48        | Knight / Cavalier of clubs
 49        | Knight of diamonds
 50        | Knight of hearts
 51        | Knight of spades
