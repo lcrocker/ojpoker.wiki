@@ -1,23 +1,23 @@
-# Hand
+There are four classes in the OneJoker library that represent hands of cards.
 
-This is the more complete of the two classes implementing [[HandInterface]].
-Every `Hand` is associated with a `Deck`, and is created from it, e.g.:
+- [[Hand]] represents a hand of up to 15 cards associated with a [[Deck]].
+- [[BigHand]] holds up to 63 cards.
+- [[FreeHand]] is a 15-card hand *not* associated with a `Deck`.
+- [[BigFreeHand]] is a 63-card hand not associated with a `Deck`.
+
+Most of the time, you should just use the [[Hand]] type unless you have
+a specific need for one of the others.
 ```
-var d = Deck("poker");
-var h = d.newHand();
+var d = Deck::by_game("poker");
+var h = Hand::new(&d);
 ```
-These have many convenience functions useful for implementing player hands
-in card games, for example, `h.draw(2)` will cause the hand to be dealt two
-cards from its associated deck. The `Hand` also uses its associated deck
-for error checking: for example, a hand from a Spanish deck would allow
-knights/cavaliers, where a hand from a Pinochle deck would not; but the
-latter would allow two nines of diamonds, while a hand from a poker deck
-would not.
+When you create a `Hand`, you must pass a pointer to the associated `Deck`.
+`Deck` is a sharable object, so you can create more than one hand from the
+same deck, then each hand can call functions like `h.draw(2)` to draw cards
+from the same deck.
 
 ## Source code
 
-[Dart](https://github.com/lcrocker/ojpoker/blob/main/dart/lib/cards/hand.dart)
-&nbsp;&middot;&nbsp;
-[Rust](https://github.com/lcrocker/ojpoker/blob/main/rust/src/cards/hand.rs)
+(https://github.com/lcrocker/onejoker/blob/main/src/containers/hand.rs)
 
 ## Questions, comments?
