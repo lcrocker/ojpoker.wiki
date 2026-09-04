@@ -1,12 +1,15 @@
-# Integer representation of playing cards
+Rather than using a structured object with rank and suit as fields, cards in the OneJoker library
+are reprented by a single integer in the range 0..63.
+However, this integer is set up so that the low two bits represent the suit and the upper six bits
+represent the rank, so it's kind of structured object anyway, we just use bitwise operations to get
+the fields.
 
-An ordinal is an integer type used to represent cards (in Dart that's `int`, in Rust, `u8`),
-shown in the table below.
-Note that using these values has several advantages: [[Suit]] can be computed with a simple
-`& 3` and [[Rank]] with a simple `>> 2` if necessary, but it often won't be, because comparing
-whole ordinals has the effect of comparing ranks. Also, the placement of these codes is such
-that the rank of deuce is 2, trey is 3, etc. to simplify add-em-up games like baccarat and blackjack.
-These ordinals are also in the same order as "high card by suit" order often used in Poker games to
+[[Suit]] can be computed with a simple `& 3` and [[Rank]] with a simple `>> 2` if necessary, but it
+often won't be, because much of the time you can still compare ranks using the plain integers without
+needing the overhead of extracting rank from suit.
+Also, the placement of these codes is such that the rank of deuce is 2, trey is 3, etc. to simplify
+add-em-up games like baccarat and blackjack.
+These integers are also in the same order as "high card by suit" order often used in Poker games to
 determine dealer position, bring-ins, and other things.
 
 Value     | Card
@@ -44,16 +47,19 @@ Value     | Card
 62        | Ace of hearts (high)
 63        | Ace of spades (high)
 64..47    | (TBD) Tarot Nouveau trumps
-48..71    | (TBD) Tarot de Marseilles trumps?
+48..71    | (TBD) Tarot de Marseilles trumps
 
-[[Ace]]s are high by default; hands being read from text files, for example, will put aces into 
-the 60..63 slots.
+[[Ace]]s are high by default; hands being read from text files, for example,
+will read "Ac", "As", etc. and will put aces into the 60..63 slots.
 But many games play aces low, so I reserve the 1 rank for those games and put
 aces there to make comparisons faster.
 The library makes this nearly automatic for most games.
 
-Knights complicate things a little bit. Most decks (even European ones) have only three face cards,
-but there are a few with all four (such as the Tarot de Marseilles), so I leave room for four.
+Knights complicate things a little bit.
+Most decks (even European ones) have only three face cards,
+but there are a few with all four (such as the Tarot), so I leave room for four.
+This adds a single x86-64 `PEXT` instruction to the code for evaluating poker hands,
+but I can live with that.
 
 [[Joker]]s and tarot trumps have neither rank nor suit.
 English/American decks of cards typically contain two jokers: one is drawn
