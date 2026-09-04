@@ -13,7 +13,7 @@ Poker or Gin that has rank sequences.
 A king-high straight, for example, has ranks 9-10-11-13-14.
 
 Though this might seem like a major inconvenience, the fact is that
-many games have a bizarre rank sequence anyway: poker has to deal with
+many games have a bizarre rank sequence anyway: Poker has to deal with
 both A-2-3-4-5 and 10-J-Q-K-A straights, Spanish decks have 6-7-J-Q,
-Tien Len has Q-K-A-2, etc.
+Tiến lên has Q-K-A-2, Euchre is, well, let's not talk about Euchre.
 So it's really no extra trouble when we'll probably need a lookup table anyway.
